@@ -1,0 +1,8 @@
+{
+  "name": "NovaSupply - Premium Lifestyle & Tech Goods",
+  "description": "A high-end e-commerce platform for curated supplies, featuring an AI-powered shopping assistant and a seamless checkout experience.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
